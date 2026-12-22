@@ -1,0 +1,12 @@
+{
+  "_note": "FICTIONAL company and numbers, for demonstration only",
+  "revenue_growth": 0.12,
+  "net_margin": 0.09,
+  "debt_to_equity": 0.40,
+  "roe": 0.14,
+  "current_ratio": 1.8,
+  "pe": 24.0,
+  "sector_pe": 28.0,
+  "peg": 1.6,
+  "fcf_yield": 0.045
+}

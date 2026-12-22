@@ -1,0 +1,19 @@
+ACME Robotics Inc. - Annual Report Excerpt (FICTIONAL, for demonstration only)
+
+Business overview. ACME Robotics designs warehouse automation systems and sells them to logistics operators across North America and Europe. The company reports two segments: hardware, which accounts for roughly sixty percent of revenue, and recurring software and maintenance services, which accounts for the remainder. Management describes demand from e-commerce fulfilment centres as the main driver of orders.
+
+Revenue and growth. Total revenue grew twelve percent year over year, driven by a twenty-two percent increase in recurring software and maintenance revenue. Hardware revenue grew seven percent as customers delayed some large installations into the next fiscal year. The order backlog at year end was the highest in the history of the company.
+
+Profitability. Net margin improved to nine percent from seven percent a year earlier, helped by a richer software mix and lower component costs. Gross margin expanded by one point. Operating expenses grew more slowly than revenue as the sales organisation reached scale.
+
+Balance sheet and cash flow. The company ended the year with net debt equal to forty percent of equity, down from sixty percent, after repaying a term loan early. Free cash flow was positive for the third consecutive year, and management expects to fund capital expenditure from internal cash generation. The current ratio is comfortable at one point eight.
+
+Valuation context. Management does not comment on its share price. Analysts typically compare the company with automation peers using price to earnings and free cash flow yield. Free cash flow yield at the current market capitalisation is about four and a half percent.
+
+Guidance. For the coming year management guides to revenue growth of ten to fourteen percent and a net margin of nine to eleven percent. Guidance assumes stable component prices and no further delays in customer site readiness.
+
+Risk factors. A single customer accounted for eighteen percent of revenue, so the loss or delay of that relationship would materially affect results. The company depends on a small number of semiconductor suppliers and has experienced lead time extensions in the past. A patent infringement lawsuit filed by a competitor is pending, and management cannot estimate the outcome. Foreign exchange movements affect European revenue translated into dollars.
+
+Competition. Competition from larger industrial automation groups is intensifying, and several well-funded start-ups have entered the autonomous mobile robot market. Management believes its integrated software platform and installed base provide a durable advantage but acknowledges price pressure in standard hardware.
+
+Capital allocation. The board authorised a modest share repurchase programme and intends to keep leverage below fifty percent of equity. No dividend is planned while growth investment remains the priority.

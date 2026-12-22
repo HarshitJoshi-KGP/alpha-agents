@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alphaagents"
+version = "0.1.0"
+description = "Multi-agent LLM framework for equity research (RAG + structured debate)"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas"]
+
+[project.optional-dependencies]
+llm = ["anthropic", "openai"]
+rag = ["chromadb", "sentence-transformers"]
+data = ["yfinance"]
+dev = ["pytest", "anthropic", "openai", "chromadb"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
