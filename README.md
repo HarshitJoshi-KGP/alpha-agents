@@ -1,5 +1,7 @@
 # AlphaAgents: multi-agent equity research with structured debate
 
+[![tests](https://github.com/HarshitJoshi-KGP/alpha-agents/actions/workflows/tests.yml/badge.svg)](https://github.com/HarshitJoshi-KGP/alpha-agents/actions/workflows/tests.yml)
+
 Five analyst agents study a stock from different angles, debate over several rounds, and a
 portfolio manager turns the result into an explained **BUY / HOLD / SELL**.
 
@@ -42,6 +44,19 @@ portfolio manager: weighted vote → BUY / HOLD / SELL, with evidence and dissen
 * **Bad LLM output.** If a reply is not valid JSON, or its numbers are not finite, the agent
   falls back to its pre-score and the stance is flagged.
 * **No look-ahead on prices or news.** Backtests cut both off at each date.
+
+## Dashboard
+
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Watch the agents change their minds round by round, open each one's evidence, and run a backtest. It works
+offline on the sample company. Visitors can paste their own Groq or Anthropic key to use a real model;
+it is kept for that session only. To host it on Streamlit Community Cloud, set the main file to `app.py`. No secrets needed.
+
+![Dashboard](docs/dashboard.png)
 
 ## Run
 
@@ -95,7 +110,7 @@ pip install -e ".[dev]"
 python -m pytest
 ```
 
-37 tests cover the agents, debate, retrieval, ChromaDB store, evaluation, and both LLM clients
+38 tests cover the agents, debate, retrieval, ChromaDB store, evaluation, dashboard, and both LLM clients
 running their real SDKs against a local stub server.
 
 **Not covered:** live LLM APIs, `SentenceTransformerEmbedder` and `fetch_prices_yfinance`.

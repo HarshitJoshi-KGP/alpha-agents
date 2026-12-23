@@ -60,7 +60,7 @@ class AnthropicClient:
 
 
 class OpenAIClient:
-    def __init__(self, model: str | None = None, api_key: str | None = None):
+    def __init__(self, model: str | None = None, api_key: str | None = None, base_url: str | None = None):
         try:
             from openai import OpenAI
         except ImportError as e:  # pragma: no cover
@@ -68,7 +68,7 @@ class OpenAIClient:
         self.model = model or os.environ.get("ALPHAAGENTS_MODEL")
         if not self.model:
             raise ValueError("pass --model or set ALPHAAGENTS_MODEL for the OpenAI provider")
-        self.client = OpenAI(api_key=api_key or os.environ.get("OPENAI_API_KEY"))
+        self.client = OpenAI(api_key=api_key or os.environ.get("OPENAI_API_KEY"), base_url=base_url)
 
     def complete(self, system: str, prompt: str, max_tokens: int = 700) -> str:  # pragma: no cover
         resp = self.client.chat.completions.create(
