@@ -1,6 +1,7 @@
 # AlphaAgents: multi-agent equity research with structured debate
 
 [![tests](https://github.com/HarshitJoshi-KGP/alpha-agents/actions/workflows/tests.yml/badge.svg)](https://github.com/HarshitJoshi-KGP/alpha-agents/actions/workflows/tests.yml)
+[![Live demo](https://img.shields.io/badge/demo-Streamlit-ff4b4b.svg)](https://aavjsuhght9e3wiwbmvrd5.streamlit.app/)
 
 Five analyst agents study a stock from different angles, debate over several rounds, and a
 portfolio manager turns the result into an explained **BUY / HOLD / SELL**.
